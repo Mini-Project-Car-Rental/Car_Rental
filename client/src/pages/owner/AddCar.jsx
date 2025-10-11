@@ -4,14 +4,14 @@ import Title from '../../components/owner/Title';
 
 
 const AddCar = () => {
-    const currency=import.meta.env.VITE_CURRENCY
+  const currency=import.meta.env.VITE_CURRENCY
   const [image, setImage] = useState(null);
   const [car, setCar] = useState({
     brand: '',
     model: '',
     year: 0,
     pricePerDay: 0,
-    category: '',       // ✅ fixed typo
+    category: '',      
     transmission: '',
     fuel_type: '',
     seating_capacity: '',
